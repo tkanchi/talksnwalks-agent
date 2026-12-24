@@ -17,7 +17,7 @@ OUTPUT_DIR = ROOT / 'outputs' / 'feed_preview'
 
 CANVAS_W = 1080
 CANVAS_H = 1350
-HANDLE = '@talksnwalks101'
+HANDLE = '@thoughtsbytulc'
 
 # Approved simplified 4:5 feed-post direction:
 # - quote is the visual hero, with restrained keyword emphasis
