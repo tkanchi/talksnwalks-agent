@@ -81,7 +81,7 @@ The artwork/background must not generate or redraw branding.
 Code adds only:
 
 1. quote / attribution
-2. lowercase `@talksnwalks101`
+2. lowercase `@thoughtsbytulc`
 
 **Do not add a logo to posts unless this rule is explicitly changed later.**
 
