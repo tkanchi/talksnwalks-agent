@@ -21,7 +21,7 @@ from carousel_landscape import (
 
 CANVAS_W = 1080
 CANVAS_H = 1350
-HANDLE = "@talksnwalks101"
+HANDLE = "@thoughtsbytulc"
 LIBRARY_FILE = Path(os.getenv("CAROUSEL_LIBRARY", "data/carousels/carousel_library.json"))
 OUTPUT_ROOT = Path(os.getenv("CAROUSEL_OUTPUT_DIR", "outputs/carousels"))
 PUBLIC_ROOT = Path(os.getenv("CAROUSEL_PUBLIC_DIR", "public/carousels"))
