@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent
 HISTORY_FILE = ROOT / "shadow_logs" / "unified" / "selection_history_active.json"
 OUTPUT_DIR = ROOT / "outputs" / "unified_shadow"
 TZ = ZoneInfo("Asia/Kolkata")
-HANDLE = "@talksnwalks101"
+HANDLE = "@thoughtsbytulc"
 
 # Instagram discovery now relies more on clear caption context than long hashtag
 # blocks. Keep these as readable phrases so the selected terms can be woven into
