@@ -1,6 +1,6 @@
 # talksnwalks-agent
 
-Automated Instagram publishing pipeline for **@talksnwalks101**.
+Automated Instagram publishing pipeline for **@thoughtsbytulc**.
 
 ## What the agent now does
 
@@ -14,7 +14,7 @@ Every Reel uses a 1080 x 1920 pure-white frame with:
 
 1. One-line centered serif quote
 2. Large black-and-white hand-drawn illustration
-3. `@talksnwalks101` centered below the illustration
+3. `@thoughtsbytulc` centered below the illustration
 4. Large negative space and no extra visual clutter
 
 ## Required illustration files
