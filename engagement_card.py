@@ -111,7 +111,7 @@ def _build_follow_card(width: int, height: int) -> Image.Image:
         _center_text(draw, line, y, body_font, INK, width)
 
     handle_font = _font(34)
-    handle = "@talksnwalks101"
+    handle = "@thoughtsbytulc"
     box = draw.textbbox((0, 0), handle, font=handle_font)
     handle_w = box[2] - box[0]
     pill_w = handle_w + 90
