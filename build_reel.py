@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 CANVAS_W = 1080
 CANVAS_H = 1920
-HANDLE = "@talksnwalks101"
+HANDLE = "@thoughtsbytulc"
 TZ = ZoneInfo("Asia/Kolkata")
 START_DATE = date.fromisoformat(os.getenv("START_DATE", "2026-08-21"))
 QUOTES_FILE = Path(os.getenv("QUOTES_FILE", "data/quotes.csv"))
