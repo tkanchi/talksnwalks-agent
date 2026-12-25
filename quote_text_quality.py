@@ -51,7 +51,7 @@ QUOTE_CORRECTIONS: dict[str, str] = {
     "SG264": "Break a large task into a next step small enough to begin immediately.",
     "SG298": "Separate what is your responsibility from what belongs to someone else.",
     "SG317": "Let happiness support performance instead of waiting until the work is complete to feel it.",
-    "SG354": "Your past can explain you without giving you permission to remain unchanged.",
+    "SG354": "Your past may explain who you became. It doesn't have to decide who you become next.",
     "SG356": "Keep proof of the hard things you have already done for the days when self-doubt returns.",
     "UC079": "Keep some ownership of your happiness instead of placing it entirely in someone else's hands.",
     "WEMP001": "Do not wait to feel perfectly ready before stepping toward the opportunity you have already earned.",
