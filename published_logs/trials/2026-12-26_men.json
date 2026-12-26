@@ -1,0 +1,13 @@
+{
+  "status": "PUBLISHED",
+  "media_type": "REELS",
+  "container_id": "18119450525231168",
+  "media_id": "18130812466909848",
+  "trial_reel": true,
+  "trial_graduation_strategy": "MANUAL",
+  "video_url": "https://raw.githubusercontent.com/tkanchi/talksnwalks-agent/cd71b5429312c7e9dfc42c3510bb9749e0e2e560/public/trials/men/2026-12-26_men.mp4",
+  "trial_stream": "men",
+  "trial_source_day": 308,
+  "trial_date": "2026-12-26",
+  "workflow_run_id": "51972961025"
+}
